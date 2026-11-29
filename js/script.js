@@ -5,80 +5,57 @@ const services = [
   {
     title: 'Soporte técnico y mantenimiento',
     tag: 'Continuidad de puestos',
-    problem: 'Fallas recurrentes en equipos de oficina, lentitud operativa e interrupciones que frenan la productividad diaria del personal.',
+    focus: 'Operatividad diaria de estaciones de trabajo, atención a usuarios y prevención de fallas en el equipamiento de oficina.',
     activities: [
-      'Atención remota y presencial de incidencias de software, sistema operativo y periféricos.',
-      'Mantenimiento preventivo periódico (limpieza física, revisión térmica y optimización) y reparaciones correctivas.',
-      'Puesta a punto, estandarización y asignación de computadoras y portátiles para nuevos ingresos.'
+      'Asistencia técnica remota y presencial para incidencias de hardware, software y periféricos.',
+      'Planes de mantenimiento preventivo, optimización y diagnóstico correctivo de equipos.',
+      'Gestión de ciclo de vida de activos: configuración, despliegue y soporte a usuarios.'
     ],
-    deliverable: 'Equipos operativos, inventario técnico actualizado y registro claro de cada intervención.',
-    benefit: 'Menos horas de trabajo perdidas por fallas técnicas y mayor vida útil de la inversión en hardware.',
     icon: 'M4 5h16v12H4z M8 21h8 M12 17v4'
   },
   {
     title: 'Redes y conectividad empresarial',
     tag: 'Conectividad estable',
-    problem: 'Caídas intermitentes de internet, zonas sin cobertura Wi-Fi, cuellos de botella y conexiones inseguras para trabajo remoto.',
+    focus: 'Estabilidad, orden y seguridad en la comunicación interna de oficinas, sucursales y conexiones remotas.',
     activities: [
-      'Diseño, instalación y ordenamiento de cableado estructurado, switches y puntos de acceso Wi-Fi empresariales.',
-      'Segmentación de redes (invitados, operaciones, administración) para aislar tráfico y mejorar el rendimiento.',
-      'Configuración de enlaces VPN seguros para conectar sucursales o permitir acceso remoto controlado.'
+      'Diseño, ordenamiento y administración de redes cableadas e inalámbricas empresariales.',
+      'Seguridad perimetral interna, segmentación de tráfico y control de accesos remotos (VPN).',
+      'Diagnóstico de enlaces, optimización de rendimiento y escalabilidad de conectividad.'
     ],
-    deliverable: 'Red documentada, cobertura inalámbrica estable y accesos remotos configurados.',
-    benefit: 'Comunicación fluida entre áreas y conexión confiable para sistemas administrativos y trabajo a distancia.',
     icon: 'M3 8q9-8 18 0 M6 12q6-6 12 0 M9 16q3-3 6 0 M12 20h.01'
   },
   {
     title: 'Servidores e infraestructura',
     tag: 'Núcleo operativo',
-    problem: 'Desorden en el acceso a carpetas compartidas, falta de control sobre permisos de usuarios y servidores sin administración periódica.',
+    focus: 'Administración ordenada de servidores, permisos de acceso y servicios centrales que sostienen la operación.',
     activities: [
-      'Configuración y administración de servidores físicos, virtualizados o en la nube según el entorno del cliente.',
-      'Gestión de dominios, políticas de acceso, cuentas de correo corporativo y permisos por rol o departamento.',
-      'Aplicación controlada de actualizaciones críticas y revisión del estado de recursos (almacenamiento y memoria).'
+      'Administración y mantenimiento de entornos físicos, virtualizados o en la nube.',
+      'Gestión centralizada de identidades, dominios, directorios y políticas de acceso.',
+      'Control de recursos, almacenamiento compartido y continuidad de servicios críticos.'
     ],
-    deliverable: 'Infraestructura centralizada con control de accesos por usuario y documentación de configuración.',
-    benefit: 'Seguridad en el manejo de información interna y orden operativo al incorporar o rotar personal.',
     icon: 'M4 3h16v7H4z M4 14h16v7H4z M7 6h.01 M7 17h.01 M11 6h6 M11 17h6'
   },
   {
-    title: 'Respaldos y recuperación de datos',
-    tag: 'Resguardo de información',
-    problem: 'Riesgo de pérdida definitiva de bases de datos, facturación o documentos clave ante fallas de disco, errores humanos o virus.',
+    title: 'Respaldos y protección de información',
+    tag: 'Resguardo preventivo',
+    focus: 'Implementación y verificación periódica de copias de seguridad para resguardar la información crítica del negocio.',
     activities: [
-      'Implementación de esquemas de copias de seguridad automatizadas locales y/o externas para archivos y bases de datos.',
-      'Definición de políticas de retención adaptadas al volumen y criticidad de la información del negocio.',
-      'Ejecución de pruebas periódicas de restauración para validar que los respaldos sean íntegros y utilizables.'
+      'Implementación de estrategias de respaldo automatizado para datos y sistemas clave.',
+      'Políticas de retención y almacenamiento redundante adaptadas a la criticidad del negocio.',
+      'Auditoría periódica y pruebas de restauración para garantizar la disponibilidad de la información.'
     ],
-    deliverable: 'Sistema de respaldo activo, bitácora de verificación y evidencia de pruebas de restauración.',
-    benefit: 'Tranquilidad gerencial y capacidad real de retomar operaciones ante un incidente inesperado.',
     icon: 'M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6 M4 12c0 4 16 4 16 0'
   },
   {
     title: 'Monitoreo y administración IT',
     tag: 'Visibilidad preventiva',
-    problem: 'Detectar fallas en servidores, enlaces o servicios críticos únicamente cuando los usuarios ya detuvieron su trabajo.',
+    focus: 'Supervisión continua de componentes clave de la infraestructura para detectar anomalías de forma temprana.',
     activities: [
-      'Implementación de supervisión sobre servidores, conectividad a Internet y dispositivos de red definidos en el alcance.',
-      'Configuración de alertas tempranas para nuestro equipo técnico ante anomalías o indisponibilidad de servicios.',
-      'Seguimiento operativo continuo y generación de reportes periódicos de estado.'
+      'Supervisión proactiva de disponibilidad y rendimiento sobre activos críticos de red.',
+      'Detección temprana de anomalías y gestión preventiva de alertas operativas.',
+      'Trazabilidad técnica, inventario actualizado e informes ejecutivos de estado.'
     ],
-    deliverable: 'Esquema de monitoreo activo e informes periódicos sobre el estado de la infraestructura.',
-    benefit: 'Anticipación ante fallas detectables y toma de decisiones gerenciales basada en visibilidad real del entorno.',
     icon: 'M3 4h18v16H3z M5 13h4l2-5 3 9 2-4h3'
-  },
-  {
-    title: 'Seguridad electrónica y control de acceso',
-    tag: 'Protección física',
-    problem: 'Puntos ciegos en instalaciones, falta de respaldo de grabaciones o ausencia de trazabilidad sobre el ingreso de personal.',
-    activities: [
-      'Instalación, configuración y mantenimiento de sistemas de videovigilancia (CCTV) y grabadores digitales.',
-      'Implementación y ajuste de dispositivos de control de acceso biométrico para áreas restringidas.',
-      'Configuración de visualización remota segura y revisión periódica del almacenamiento de grabaciones.'
-    ],
-    deliverable: 'Cámaras y controles operativos con acceso remoto configurado y registros de eventos activos.',
-    benefit: 'Mayor control sobre instalaciones, activos físicos y horarios de acceso sin depender de procesos manuales.',
-    icon: 'M3 8h12v10H3z M15 11l6-3v10l-6-3 M7 5h4'
   }
 ];
 
@@ -87,7 +64,7 @@ if (serviceList) {
   serviceList.innerHTML = services
     .map(
       (service, index) => `
-      <article class="service group bg-white border border-[#d7e3e8] hover:border-samand-teal/60 p-6 md:p-7 rounded-2xl flex flex-col relative overflow-hidden transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:shadow-samand-navy/10">
+      <article class="service group w-full md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)] bg-white border border-[#d7e3e8] hover:border-samand-teal/60 p-6 md:p-7 rounded-2xl flex flex-col relative overflow-hidden transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:shadow-samand-navy/10">
         <span class="absolute top-0 inset-x-0 h-[3px] bg-gradient-to-r from-samand-teal to-samand-cyan opacity-0 group-hover:opacity-100 transition-opacity"></span>
         
         <div class="flex justify-between items-start gap-3 mb-5">
@@ -105,12 +82,12 @@ if (serviceList) {
         <h3 class="text-[19px] font-semibold tracking-tight leading-snug text-samand-navy mb-3">${service.title}</h3>
 
         <div class="bg-[#f6f9fb] border-l-[3px] border-samand-cyan rounded-r-lg px-3.5 py-3 mb-5">
-          <span class="block text-[10px] font-bold uppercase tracking-wider text-samand-teal-text mb-1">Problema que resuelve</span>
-          <p class="text-[13px] text-[#374a54] leading-relaxed m-0">${service.problem}</p>
+          <span class="block text-[10px] font-bold uppercase tracking-wider text-samand-teal-text mb-1">Enfoque operativo</span>
+          <p class="text-[13px] text-[#374a54] leading-relaxed m-0">${service.focus}</p>
         </div>
 
-        <div class="mb-5">
-          <span class="block text-[10.5px] font-bold uppercase tracking-wider text-samand-navy mb-2.5">Qué realizamos</span>
+        <div class="mb-6">
+          <span class="block text-[10.5px] font-bold uppercase tracking-wider text-samand-navy mb-2.5">Áreas de gestión y soporte</span>
           <ul class="list-none p-0 m-0 grid gap-2 text-[13px] text-[#465a65] leading-relaxed">
             ${service.activities
               .map(
@@ -121,20 +98,9 @@ if (serviceList) {
           </ul>
         </div>
 
-        <div class="mt-auto pt-4 border-t border-[#e6eff2] grid gap-2.5 text-[12.5px]">
-          <div class="bg-[#f9fbfc] border border-[#e6eff2] rounded-lg px-3 py-2.5">
-            <strong class="block text-[10.5px] uppercase tracking-wider text-samand-navy mb-0.5">Qué recibe el cliente</strong>
-            <span class="text-[#465a65] leading-snug block">${service.deliverable}</span>
-          </div>
-          <div class="bg-[#f0f8f7] border border-[#d6ece9] rounded-lg px-3 py-2.5">
-            <strong class="block text-[10.5px] uppercase tracking-wider text-samand-teal-text mb-0.5">Beneficio operativo</strong>
-            <span class="text-[#2b4442] leading-snug block">${service.benefit}</span>
-          </div>
-        </div>
-
-        <div class="pt-4 mt-4 border-t border-[#edf3f5] flex justify-between items-center">
+        <div class="mt-auto pt-4 border-t border-[#edf3f5] flex justify-between items-center">
           <a href="#contacto" data-preset="${service.title}" class="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-samand-teal-text group-hover:text-samand-navy group-hover:gap-2.5 transition-all">
-            <span>Evaluar este servicio</span> <span aria-hidden="true">↗</span>
+            <span>Consultar alcance</span> <span aria-hidden="true">↗</span>
           </a>
         </div>
       </article>`
@@ -374,5 +340,33 @@ if (faqAccordion) {
       if (targetPanel) targetPanel.hidden = isExpanded;
       icon?.classList.toggle('rotate-45', !isExpanded);
     });
+  });
+}
+
+/* =========================================
+   7. DESPLEGABLE DE TABLA COMPARATIVA DE PLANES
+   ========================================= */
+const toggleComparisonBtn = document.querySelector('#toggle-comparison-btn');
+const extraComparisonRows = document.querySelectorAll('[data-extra-comparison]');
+
+if (toggleComparisonBtn && extraComparisonRows.length) {
+  const labelEl = toggleComparisonBtn.querySelector('[data-toggle-label]');
+  const iconEl = toggleComparisonBtn.querySelector('[data-toggle-icon]');
+
+  toggleComparisonBtn.addEventListener('click', () => {
+    const isExpanded = toggleComparisonBtn.getAttribute('aria-expanded') === 'true';
+    const nextState = !isExpanded;
+
+    extraComparisonRows.forEach((row) => {
+      row.hidden = !nextState;
+    });
+
+    toggleComparisonBtn.setAttribute('aria-expanded', String(nextState));
+    if (labelEl) {
+      labelEl.textContent = nextState
+        ? 'Ver menos detalles'
+        : `Ver más detalles (${extraComparisonRows.length} características adicionales)`;
+    }
+    iconEl?.classList.toggle('rotate-180', nextState);
   });
 }

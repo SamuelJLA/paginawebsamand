@@ -234,12 +234,12 @@
             </h2>
           </div>
           <p class="max-w-[380px] text-[#465a65] leading-[1.8] text-sm md:text-[14.5px] m-0">
-            Cubrimos las áreas clave de infraestructura, soporte, seguridad física y monitoreo que mantienen tu operación andando.
+            Cubrimos las áreas clave de infraestructura, soporte, respaldos y monitoreo que mantienen tu operación andando.
           </p>
         </div>
 
         <!-- Contenedor poblado por js/script.js -->
-        <div class="service-list grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 items-stretch"></div>
+        <div class="service-list flex flex-wrap justify-center gap-6 items-stretch"></div>
       </div>
     </section>
 
@@ -361,7 +361,7 @@
               </h3>
 
               <blockquote class="m-0 mb-6 bg-[#101c26] border-l-[3px] border-samand-teal rounded-r-xl px-4 py-3 text-[13.5px] font-medium text-[#e6f3f8] leading-relaxed">
-                “Control completo de tus activos, ubicaciones físicas y conexiones de red en un solo entorno.”
+                “Control visual completo de tus activos, ubicaciones físicas y conexiones de red en un solo entorno.”
               </blockquote>
 
               <!-- Ilustración conceptual esquemática (Croquis físico + Topología lógica) -->
@@ -430,13 +430,13 @@
             <div class="border-l-2 border-[#6e8999] pl-4">
               <span class="block text-[11px] font-bold uppercase tracking-wider text-[#9bb5c4] mb-1">En el Plan Básico</span>
               <p class="text-[13px] text-[#d5e3eb] leading-relaxed m-0">
-                Incluye monitoreo esencial según condiciones del plan. SAMANDTECH administra internamente el inventario como respaldo al soporte (sin acceso del cliente al sistema ni croquis).
+                Incluye monitoreo esencial según condiciones del plan para supervisar la operatividad base de tus equipos.
               </p>
             </div>
             <div class="border-l-2 border-samand-cyan pl-4">
               <span class="block text-[11px] font-bold uppercase tracking-wider text-samand-cyan mb-1">En los Planes Avanzado e Integral</span>
               <p class="text-[13px] text-[#d5e3eb] leading-relaxed m-0">
-                Incluye monitoreo proactivo de servidores, Internet y red, más <strong>acceso directo del cliente</strong> al sistema de inventario, croquis físico y topología de red.
+                Incluye monitoreo proactivo de servidores, Internet y red, más <strong>acceso directo del cliente</strong> al sistema de inventario y topología de red (con <strong>croquis físico</strong> incluido en el Plan Integral).
               </p>
             </div>
           </div>
@@ -449,7 +449,7 @@
       </div>
     </section>
 
-    <!-- PLANES MSP (ALTERNATIVA A: COTIZACIÓN PERSONALIZADA + SISTEMAS PROPIOS INTEGRADOS) -->
+    <!-- PLANES MSP -->
     <section id="planes" aria-labelledby="heading-planes" class="bg-[#f8fafb] py-16 md:py-28">
       <div class="w-[min(1240px,88%)] mx-auto">
         <div class="section-head flex flex-col md:flex-row justify-between md:items-end gap-6 md:gap-14 mb-11">
@@ -475,34 +475,28 @@
               <span class="text-[11px] font-semibold text-samand-navy bg-[#edf3f5] border border-[#d5e2e7] px-2.5 py-1 rounded-full">1 a 10 equipos</span>
             </div>
             <h3 id="plan-basico" class="text-[28px] font-semibold tracking-tight mt-4 mb-2 text-samand-navy">Básico</h3>
-            <p class="text-[13.5px] leading-relaxed text-[#4f636e] mb-5 min-h-[44px]">Para comercios, oficinas pequeñas y despachos que buscan soporte continuo sin complejidad.</p>
+            <p class="text-[13.5px] leading-relaxed text-[#4f636e] mb-5 lg:min-h-[66px]">Para comercios, oficinas pequeñas y despachos que buscan soporte continuo sin complejidad.</p>
 
             <div class="py-4 mb-4 border-y border-[#e4edf1]">
               <div class="text-xl font-bold tracking-tight text-samand-navy leading-snug">Cotización personalizada</div>
               <div class="text-xs font-semibold text-samand-teal-text mt-1">Según inventario de equipos y alcance</div>
             </div>
 
-            <dl class="mb-5 p-4 bg-[#f4f8fa] border border-[#e1ebf0] rounded-xl grid gap-2.5">
-              <div>
-                <dt class="text-[10px] font-bold tracking-wider uppercase text-samand-muted">Horario y SLA</dt>
-                <dd class="m-0 text-xs font-semibold leading-snug text-samand-navy">Lun – Vie · 8:00 a. m. – 5:00 p. m. · Respuesta ≤ 4 h</dd>
-              </div>
-              <div>
-                <dt class="text-[10px] font-bold tracking-wider uppercase text-samand-muted">Visitas incluidas</dt>
-                <dd class="m-0 text-xs font-semibold leading-snug text-samand-navy">1 visita preventiva mensual</dd>
-              </div>
-            </dl>
+            <div class="mb-5 p-4 bg-[#f4f8fa] border border-[#e1ebf0] rounded-xl lg:min-h-[76px] flex flex-col justify-center">
+              <span class="block text-[10px] font-bold tracking-wider uppercase text-samand-muted mb-1">Horario y atención</span>
+              <p class="m-0 text-xs font-semibold leading-snug text-samand-navy">Lun – Vie · 8:00 a. m. – 5:00 p. m. · Respuesta oportuna ante emergencias</p>
+            </div>
 
             <ul class="list-none p-0 mb-5 divide-y divide-[#849eaa22] text-[13px] text-[#2b3f4a]">
               <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Soporte remoto de incidencias</li>
-              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Mantenimiento preventivo programado</li>
+              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">2 visitas preventivas mensuales (1 quincenal)</li>
+              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Respuesta oportuna ante cualquier emergencia presentada</li>
               <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Administración básica de red y Wi-Fi</li>
               <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Monitoreo esencial según condiciones del plan</li>
-              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Inventario gestionado internamente por SAMANDTECH</li>
-              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Verificación mensual de respaldos e informe ejecutivo</li>
+              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Verificación mensual de respaldos (si el cliente cuenta con el medio para realizarlo) e informe ejecutivo</li>
             </ul>
 
-            <p class="text-xs text-samand-slate leading-relaxed mt-auto mb-5 pt-3">Ideal para operaciones de 1 a 10 equipos. Emergencias fuera de horario o visitas urgentes se atienden bajo tarifa preferencial. No incluye acceso del cliente al portal de inventario ni croquis.</p>
+            <p class="text-xs text-samand-slate leading-relaxed mt-auto mb-5 pt-3">Ideal para operaciones de 1 a 10 equipos que requieren acompañamiento preventivo quincenal y respaldo técnico oportuno.</p>
             <a href="#contacto" data-preset="Plan Básico (A cotizar)" class="border-t border-[#849eaa38] pt-4 text-[13.5px] font-semibold flex justify-between items-center text-samand-navy hover:text-samand-teal-text transition-colors">
               <span>Solicitar cotización Básica</span><span aria-hidden="true">→</span>
             </a>
@@ -515,30 +509,24 @@
               <span class="text-[11px] font-semibold text-[#d8f6fc] bg-samand-cyan/15 border border-samand-cyan/35 px-2.5 py-1 rounded-full">11 a 25 equipos</span>
             </div>
             <h3 id="plan-avanzado" class="text-[28px] font-semibold tracking-tight mt-4 mb-2 text-white">Avanzado</h3>
-            <p class="text-[13.5px] leading-relaxed text-[#c5d9e2] mb-5 min-h-[44px]">Para pymes con operación diaria continua que requieren gestión proactiva, monitoreo y prioridad.</p>
+            <p class="text-[13.5px] leading-relaxed text-[#c5d9e2] mb-5 lg:min-h-[66px]">Para pymes con operación diaria continua que requieren gestión proactiva, monitoreo y prioridad.</p>
 
             <div class="py-4 mb-4 border-y border-white/15">
               <div class="text-xl font-bold tracking-tight text-white leading-snug">Cotización personalizada</div>
               <div class="text-xs font-semibold text-samand-cyan mt-1">Según inventario de equipos y complejidad</div>
             </div>
 
-            <dl class="mb-5 p-4 bg-[#12222d80] border border-[#2c4d5b] rounded-xl grid gap-2.5">
-              <div>
-                <dt class="text-[10px] font-bold tracking-wider uppercase text-[#9ec4d2]">Horario y SLA</dt>
-                <dd class="m-0 text-xs font-semibold leading-snug text-[#eef7fa]">Lun – Sáb · 7:00 a. m. – 8:00 p. m. · Respuesta ≤ 2 h</dd>
-              </div>
-              <div>
-                <dt class="text-[10px] font-bold tracking-wider uppercase text-[#9ec4d2]">Visitas incluidas</dt>
-                <dd class="m-0 text-xs font-semibold leading-snug text-[#eef7fa]">2 visitas preventivas al mes + 2 emergencias incluidas</dd>
-              </div>
-            </dl>
+            <div class="mb-5 p-4 bg-[#12222d80] border border-[#2c4d5b] rounded-xl lg:min-h-[76px] flex flex-col justify-center">
+              <span class="block text-[10px] font-bold tracking-wider uppercase text-[#9ec4d2] mb-1">Horario y atención</span>
+              <p class="m-0 text-xs font-semibold leading-snug text-[#eef7fa]">Lun – Sáb · 8:00 a. m. – 8:00 p. m. · Respuesta prioritaria ante eventualidades</p>
+            </div>
 
             <ul class="list-none p-0 mb-5 divide-y divide-white/10 text-[13px] text-[#e1edf2]">
               <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-cyan">Todo lo incluido en el Plan Básico</li>
+              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-cyan">4 visitas preventivas al mes (1 semanal) y atención prioritaria sin afectar tus visitas programadas</li>
               <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-cyan">Monitoreo proactivo de servidores, Internet y dispositivos de red</li>
-              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-cyan">Acceso del cliente al sistema propio de inventario</li>
-              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-cyan">Croquis físico de instalaciones y topología de red</li>
-              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-cyan">Gestión de respaldos, pruebas de restauración y reportes detallados</li>
+              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-cyan">Acceso del cliente al sistema propio de inventario y topología de red</li>
+              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-cyan">Gestión de respaldos locales y en la nube (si el usuario dispone del servicio) y reportes detallados</li>
             </ul>
 
             <p class="text-xs text-[#abc5d0] leading-relaxed mt-auto mb-5 pt-3">Pensado para empresas de 11 a 25 equipos con alta dependencia operativa. Incluye soporte remoto prioritario en horario extendido y visibilidad completa de activos.</p>
@@ -554,30 +542,24 @@
               <span class="text-[11px] font-semibold text-white bg-samand-navy border border-samand-navy px-2.5 py-1 rounded-full">Más de 25 equipos</span>
             </div>
             <h3 id="plan-integral" class="text-[28px] font-semibold tracking-tight mt-4 mb-2 text-samand-navy">Integral</h3>
-            <p class="text-[13.5px] leading-relaxed text-[#4f636e] mb-5 min-h-[44px]">Para empresas consolidadas, clínicas o multi-sede que requieren administración IT completa y respaldo continuo.</p>
+            <p class="text-[13.5px] leading-relaxed text-[#4f636e] mb-5 lg:min-h-[66px]">Para empresas consolidadas, clínicas o multi-sede que requieren administración IT completa y respaldo continuo.</p>
 
             <div class="py-4 mb-4 border-y border-[#e4edf1]">
               <div class="text-xl font-bold tracking-tight text-samand-navy leading-snug">Cotización personalizada</div>
               <div class="text-xs font-semibold text-samand-teal-text mt-1">A medida según sedes y criticidad operativa</div>
             </div>
 
-            <dl class="mb-5 p-4 bg-white border border-[#d6e3e9] rounded-xl grid gap-2.5">
-              <div>
-                <dt class="text-[10px] font-bold tracking-wider uppercase text-samand-muted">Horario y SLA</dt>
-                <dd class="m-0 text-xs font-semibold leading-snug text-samand-navy">24/7 para críticos · Respuesta ≤ 1 h</dd>
-              </div>
-              <div>
-                <dt class="text-[10px] font-bold tracking-wider uppercase text-samand-muted">Visitas incluidas</dt>
-                <dd class="m-0 text-xs font-semibold leading-snug text-samand-navy">Visitas semanales programadas + emergencias ilimitadas</dd>
-              </div>
-            </dl>
+            <div class="mb-5 p-4 bg-white border border-[#d6e3e9] rounded-xl lg:min-h-[76px] flex flex-col justify-center">
+              <span class="block text-[10px] font-bold tracking-wider uppercase text-samand-muted mb-1">Horario y SLA crítico</span>
+              <p class="m-0 text-xs font-semibold leading-snug text-samand-navy">24/7 para servicios críticos · Respuesta ≤ 1 h</p>
+            </div>
 
             <ul class="list-none p-0 mb-5 divide-y divide-[#849eaa22] text-[13px] text-[#2b3f4a]">
               <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Todo lo incluido en el Plan Avanzado</li>
-              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Monitoreo proactivo de servidores, Internet y dispositivos de red</li>
-              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Acceso completo a inventario, croquis físico y topología de red</li>
-              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Administración integral de servidores y virtualización</li>
-              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Gestión de seguridad perimetral, CCTV y acceso biométrico</li>
+              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Visitas preventivas semanales + atención de emergencias ilimitadas</li>
+              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Croquis físico de instalaciones integrado en el sistema de inventario y topología</li>
+              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Administración integral de servidores, virtualización y políticas de acceso</li>
+              <li class="py-2.5 pl-5 relative before:content-['✓'] before:absolute before:left-0 before:font-bold before:text-samand-teal-text">Servicio de respaldo en la nube incluido (cuente o no el cliente con un servicio propio)</li>
             </ul>
 
             <p class="text-xs text-samand-slate leading-relaxed mt-auto mb-5 pt-3">Cobertura dedicada para infraestructuras críticas o más de 25 equipos. El alcance exacto se ajusta tras levantamiento técnico.</p>
@@ -592,17 +574,17 @@
           <div class="flex justify-between items-end gap-6 flex-wrap mb-5">
             <div>
               <h3 class="text-lg md:text-[21px] font-semibold tracking-tight mb-1.5 text-samand-navy">Comparativa detallada de planes</h3>
-              <p class="text-[13.5px] text-[#4f636e] m-0">Evalúa el alcance operativo, tiempos de respuesta y sistemas propios incluidos en cada nivel de cobertura.</p>
+              <p class="text-[13.5px] text-[#4f636e] m-0">Evalúa el alcance operativo, visitas preventivas y sistemas propios incluidos en cada nivel de cobertura.</p>
             </div>
             <div class="flex gap-4 flex-wrap text-[11.5px] text-[#4f636e] font-semibold" aria-hidden="true">
               <span class="inline-flex items-center gap-1.5"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d18] text-samand-teal-text">✓</i> Incluido</span>
-              <span class="inline-flex items-center gap-1.5"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#11c6ea20] text-[#09697f]">◐</i> Según alcance / interno</span>
+              <span class="inline-flex items-center gap-1.5"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#11c6ea20] text-[#09697f]">◐</i> Según medio / alcance</span>
               <span class="inline-flex items-center gap-1.5"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#7a88951c] text-samand-muted">—</i> No incluido</span>
             </div>
           </div>
 
           <div class="overflow-x-auto border border-[#e1ebf0] rounded-xl" role="region" aria-label="Tabla comparativa de planes MSP" tabindex="0">
-            <table class="w-full min-w-[740px] border-collapse text-left text-[13px]">
+            <table id="plans-comparison-table" class="w-full min-w-[740px] border-collapse text-left text-[13px]">
               <thead>
                 <tr class="border-b border-[#dbe5e9]">
                   <th scope="col" class="w-[24%] bg-[#f4f8fa] px-4 py-4 text-[11px] tracking-wider uppercase text-samand-muted">Características</th>
@@ -621,6 +603,7 @@
                 </tr>
               </thead>
               <tbody class="divide-y divide-[#edf3f5] text-[#273b46]">
+                <!-- 5 FILAS PRINCIPALES VISIBLES -->
                 <tr class="hover:bg-[#f8fbfc]">
                   <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Capacidad operativa sugerida</th>
                   <td class="px-4 py-3.5">Hasta 10 equipos <span class="block text-[11px] font-normal text-samand-slate mt-0.5">Escalable por equipo adicional</span></td>
@@ -628,84 +611,90 @@
                   <td class="px-4 py-3.5">Desde 26 equipos <span class="block text-[11px] font-normal text-samand-slate mt-0.5">Dimensionamiento a medida</span></td>
                 </tr>
                 <tr class="hover:bg-[#f8fbfc]">
+                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Visitas preventivas en sitio</th>
+                  <td class="px-4 py-3.5">2 visitas al mes (1 quincenal)</td>
+                  <td class="px-4 py-3.5 bg-[#11c6ea08]">4 visitas al mes (1 semanal)</td>
+                  <td class="px-4 py-3.5">Visitas semanales programadas</td>
+                </tr>
+                <tr class="hover:bg-[#f8fbfc]">
+                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Atención ante emergencias</th>
+                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Respuesta oportuna</span></td>
+                  <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Prioritaria sin afectar visitas</span></td>
+                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Emergencias ilimitadas (respuesta ≤ 1 h)</span></td>
+                </tr>
+                <tr class="hover:bg-[#f8fbfc]">
+                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Sistema de inventario y topología</th>
+                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-medium text-samand-muted"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#7a88951c] text-samand-muted">—</i> No incluido</span></td>
+                  <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Acceso a inventario y topología de red</span></td>
+                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Acceso completo + auditoría continua</span></td>
+                </tr>
+                <tr class="hover:bg-[#f8fbfc]">
+                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Respaldos y protección de datos</th>
+                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#095b6e]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#11c6ea24] text-[#09697f]">◐</i> Verificación mensual (si dispone del medio)</span></td>
+                  <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#095b6e]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#11c6ea24] text-[#09697f]">◐</i> Gestión local y nube (si dispone del servicio)</span></td>
+                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Servicio de respaldo en la nube incluido</span></td>
+                </tr>
+
+                <!-- FILAS ADICIONALES OCULTAS POR DEFECTO -->
+                <tr data-extra-comparison hidden class="hover:bg-[#f8fbfc]">
                   <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Horario de atención</th>
                   <td class="px-4 py-3.5">Lun – Vie · 8:00 a. m. – 5:00 p. m.</td>
-                  <td class="px-4 py-3.5 bg-[#11c6ea08]">Lun – Sáb · 7:00 a. m. – 8:00 p. m.</td>
+                  <td class="px-4 py-3.5 bg-[#11c6ea08]">Lun – Sáb · 8:00 a. m. – 8:00 p. m.</td>
                   <td class="px-4 py-3.5">24/7 para servicios críticos</td>
                 </tr>
-                <tr class="hover:bg-[#f8fbfc]">
-                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Tiempo máximo de respuesta (SLA)</th>
-                  <td class="px-4 py-3.5">≤ 4 horas hábiles</td>
-                  <td class="px-4 py-3.5 bg-[#11c6ea08]">≤ 2 horas</td>
-                  <td class="px-4 py-3.5">≤ 1 hora</td>
-                </tr>
-                <tr class="hover:bg-[#f8fbfc]">
-                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Visitas preventivas en sitio</th>
-                  <td class="px-4 py-3.5">1 visita al mes</td>
-                  <td class="px-4 py-3.5 bg-[#11c6ea08]">2 visitas al mes</td>
-                  <td class="px-4 py-3.5">4 visitas al mes (semanal)</td>
-                </tr>
-                <tr class="hover:bg-[#f8fbfc]">
-                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Visitas por emergencia</th>
-                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#095b6e]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#11c6ea24] text-[#09697f]">◐</i> Bajo tarifa preferencial</span></td>
-                  <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> 2 incluidas al mes</span></td>
-                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Ilimitadas</span></td>
-                </tr>
-                <tr class="hover:bg-[#f8fbfc]">
+                <tr data-extra-comparison hidden class="hover:bg-[#f8fbfc]">
                   <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Monitoreo de infraestructura</th>
                   <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#095b6e]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#11c6ea24] text-[#09697f]">◐</i> Monitoreo esencial (según plan)</span></td>
                   <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Monitoreo proactivo (servidores, Internet y red)</span></td>
                   <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Monitoreo proactivo + personalizado</span></td>
                 </tr>
-                <tr class="hover:bg-[#f8fbfc]">
-                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Sistema de inventario y documentación</th>
-                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#095b6e]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#11c6ea24] text-[#09697f]">◐</i> Gestión interna SAMANDTECH (sin acceso cliente)</span></td>
-                  <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Acceso del cliente a inventario tecnológico</span></td>
-                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Acceso completo + auditoría continua</span></td>
-                </tr>
-                <tr class="hover:bg-[#f8fbfc]">
-                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Croquis físico y topología de red</th>
+                <tr data-extra-comparison hidden class="hover:bg-[#f8fbfc]">
+                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Croquis físico de instalaciones</th>
                   <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-medium text-samand-muted"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#7a88951c] text-samand-muted">—</i> No incluido</span></td>
-                  <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Croquis físico y topología de red</span></td>
-                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Croquis físico, topología y documentación</span></td>
+                  <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-medium text-samand-muted"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#7a88951c] text-samand-muted">—</i> No incluido</span></td>
+                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Integrado en sistema de inventario</span></td>
                 </tr>
-                <tr class="hover:bg-[#f8fbfc]">
-                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Soporte remoto y mesa de ayuda</th>
+                <tr data-extra-comparison hidden class="hover:bg-[#f8fbfc]">
+                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Soporte remoto de incidencias</th>
                   <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Incluido</span></td>
                   <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Prioritario</span></td>
                   <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Dedicado</span></td>
                 </tr>
-                <tr class="hover:bg-[#f8fbfc]">
+                <tr data-extra-comparison hidden class="hover:bg-[#f8fbfc]">
                   <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Administración de red y Wi-Fi</th>
                   <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Configuración básica</span></td>
                   <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Gestión proactiva</span></td>
                   <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Gestión integral + VLAN/VPN</span></td>
                 </tr>
-                <tr class="hover:bg-[#f8fbfc]">
-                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Respaldos y bases de datos</th>
-                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Verificación mensual</span></td>
-                  <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Gestión + pruebas de restauración</span></td>
-                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Automatizado + continuidad</span></td>
-                </tr>
-                <tr class="hover:bg-[#f8fbfc]">
+                <tr data-extra-comparison hidden class="hover:bg-[#f8fbfc]">
                   <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Gestión de usuarios y accesos</th>
                   <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#095b6e]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#11c6ea24] text-[#09697f]">◐</i> Altas y bajas puntuales</span></td>
                   <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Correos, dominios y permisos</span></td>
                   <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Control integral y políticas</span></td>
                 </tr>
-                <tr class="hover:bg-[#f8fbfc]">
-                  <th scope="row" class="px-4 py-3.5 font-semibold text-samand-navy bg-[#fcfdfe]">Soporte CCTV y acceso biométrico</th>
-                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-medium text-samand-muted"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#7a88951c] text-samand-muted">—</i> Por proyecto</span></td>
-                  <td class="px-4 py-3.5 bg-[#11c6ea08]"><span class="inline-flex items-center gap-1.5 font-semibold text-[#095b6e]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#11c6ea24] text-[#09697f]">◐</i> Revisión operativa básica</span></td>
-                  <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 font-semibold text-[#0d524c]"><i class="inline-grid place-items-center w-4.5 h-4.5 rounded-full not-italic text-[10px] font-bold bg-[#00877d1c] text-samand-teal-text">✓</i> Administración y mantenimiento</span></td>
-                </tr>
               </tbody>
             </table>
+          </div>
+
+          <!-- Botón desplegable Ver más detalles -->
+          <div class="mt-4 flex justify-center">
+            <button
+              type="button"
+              id="toggle-comparison-btn"
+              aria-expanded="false"
+              aria-controls="plans-comparison-table"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#f4f8fa] hover:bg-[#e8f1f5] border border-[#d5e3e9] text-samand-navy text-xs font-semibold tracking-wide cursor-pointer transition-all"
+            >
+              <span data-toggle-label>Ver más detalles (6 características adicionales)</span>
+              <svg data-toggle-icon class="w-4 h-4 text-samand-teal-text transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
           </div>
         </div>
 
         <p class="text-xs leading-[1.75] max-w-[920px] text-samand-slate mt-6">
-          Todos los planes se cotizan a la medida según cantidad de equipos, sedes, complejidad de servidores y requerimientos operativos levantados durante el diagnóstico inicial. El servicio opera bajo acuerdo de nivel de servicio (SLA) definido antes de iniciar.
+          Todos los planes se cotizan a la medida según cantidad de equipos, sedes, complejidad de servidores y requerimientos operativos levantados durante el diagnóstico inicial.
         </p>
       </div>
     </section>
@@ -816,21 +805,21 @@
                 </div>
               </article>
 
-              <!-- Bloque 5 -->
+              <!-- Bloque 5: Desarrollo de páginas web y aplicativos web -->
               <article class="project-card bg-[#16222e]/90 border border-[#314859] hover:border-samand-cyan/60 rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1">
                 <div>
                   <div class="flex items-center justify-between gap-2 mb-4">
-                    <span class="text-[10.5px] font-semibold uppercase tracking-wider text-samand-cyan bg-samand-cyan/10 border border-samand-cyan/25 px-2.5 py-1 rounded-md">Videovigilancia</span>
+                    <span class="text-[10.5px] font-semibold uppercase tracking-wider text-samand-cyan bg-samand-cyan/10 border border-samand-cyan/25 px-2.5 py-1 rounded-md">Desarrollo digital</span>
                     <span class="font-mono text-xs text-[#8ea5b3]">05</span>
                   </div>
-                  <h3 class="text-[17.5px] font-semibold text-white leading-snug mb-2.5">Instalación y configuración de CCTV</h3>
+                  <h3 class="text-[17.5px] font-semibold text-white leading-snug mb-2.5">Páginas web y aplicativos web</h3>
                   <p class="text-[13px] text-[#bfd0da] leading-relaxed m-0">
-                    Diseño de cobertura, montaje de cámaras IP o analógicas, configuración de grabadores, almacenamiento de video y acceso remoto seguro para supervisión gerencial.
+                    Diseño y desarrollo de sitios web corporativos, landing pages comerciales y aplicativos web a la medida para digitalizar procesos internos, catálogos o atención a clientes, con diseño responsive y enfoque profesional.
                   </p>
                 </div>
                 <div class="pt-4 mt-5 border-t border-white/10 flex items-center justify-between text-[12px]">
-                  <span class="text-[#94abb8]">Sujeto a inspección en sitio</span>
-                  <a href="#contacto" data-preset="Proyecto: Instalación de CCTV" class="font-semibold text-samand-cyan hover:text-white transition-colors">Cotizar →</a>
+                  <span class="text-[#94abb8]">Sujeto a levantamiento de requerimientos</span>
+                  <a href="#contacto" data-preset="Proyecto: Página web o aplicativo web" class="font-semibold text-samand-cyan hover:text-white transition-colors">Cotizar →</a>
                 </div>
               </article>
 
@@ -841,7 +830,7 @@
                     <span class="text-[10.5px] font-semibold uppercase tracking-wider text-samand-cyan bg-samand-cyan/10 border border-samand-cyan/25 px-2.5 py-1 rounded-md">Evaluación técnica</span>
                     <span class="font-mono text-xs text-[#8ea5b3]">06</span>
                   </div>
-                  <h3 class="text-[17.5px] font-semibold text-white leading-snug mb-2.5">Asesoría y diagnóstico de infraestructura</h3>
+                  <h3 class="text-[17.5px] font-semibold text-white leading-snug mb-2.5">Asesoría/Consultaría y diagnóstico de infraestructura</h3>
                   <p class="text-[13px] text-[#bfd0da] leading-relaxed m-0">
                     Levantamiento técnico del estado actual de tus redes, servidores, respaldos y equipamiento para entregarte un informe objetivo con hallazgos, riesgos y prioridades de mejora.
                   </p>
@@ -920,7 +909,7 @@
           </div>
 
           <h2 id="heading-clientes" class="font-brand text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-[-1.2px] leading-[1.15] text-samand-navy mb-5">
-            Empresas que confían en nuestra tecnología
+            Empresas que han confiado en nuestra tecnología
           </h2>
 
           <p class="text-sm sm:text-base leading-relaxed text-samand-slate">
@@ -981,8 +970,7 @@
         </ul>
 
         <p class="mt-6 text-center text-xs text-samand-slate">
-          Se muestran únicamente las organizaciones con autorización expresa para su publicación.
-        </p>
+          "Por respeto a la confidencialidad operativa de nuestros aliados, publicamos únicamente las marcas que nos autorizan a compartir su referencia."
       </div>
     </section>
 
@@ -1113,7 +1101,7 @@
             </h3>
             <div id="faq-panel-7" role="region" aria-labelledby="faq-btn-7" hidden class="faq-panel px-5 pb-5 md:px-6 md:pb-5 text-[13.5px] text-[#465a65] leading-[1.75] border-t border-[#eef4f6]">
               <p class="m-0 pt-3.5">
-                Depende del plan activo: en el <strong>Plan Básico</strong>, las visitas urgentes o fuera de las preventivas programadas se atienden bajo tarifa preferencial; el <strong>Plan Avanzado</strong> incluye hasta 2 visitas de emergencia al mes; y el <strong>Plan Integral</strong> contempla emergencias ilimitadas.
+                En el <strong>Plan Básico</strong> cuentas con respuesta oportuna ante cualquier emergencia presentada. En el <strong>Plan Avanzado</strong> recibes atención prioritaria ante eventualidades sin descontar tus 4 visitas preventivas programadas, y en el <strong>Plan Integral</strong> dispones de atención crítica 24/7.
               </p>
             </div>
           </div>
@@ -1122,7 +1110,7 @@
           <div class="faq-item bg-white border border-[#dbe5e9] rounded-xl overflow-hidden transition-colors">
             <h3 class="m-0 text-[15px] md:text-base font-semibold text-samand-navy">
               <button type="button" id="faq-btn-8" aria-expanded="false" aria-controls="faq-panel-8" class="faq-trigger w-full text-left px-5 py-4 md:px-6 md:py-5 flex items-center justify-between gap-4 cursor-pointer hover:bg-[#f8fbfc] transition-colors">
-                <span>8. ¿Cómo se protegen las credenciales y la información de los clientes?</span>
+                <span>8. ¿Cómo protegemos la información de los usuarios por posibles accesos no autorizados?</span>
                 <span class="faq-icon w-7 h-7 rounded-lg bg-[#f0f6f8] border border-[#dce8ed] text-samand-teal-text grid place-items-center shrink-0 text-sm font-bold transition-transform duration-200" aria-hidden="true">+</span>
               </button>
             </h3>
@@ -1137,13 +1125,13 @@
           <div class="faq-item bg-white border border-[#dbe5e9] rounded-xl overflow-hidden transition-colors">
             <h3 class="m-0 text-[15px] md:text-base font-semibold text-samand-navy">
               <button type="button" id="faq-btn-9" aria-expanded="false" aria-controls="faq-panel-9" class="faq-trigger w-full text-left px-5 py-4 md:px-6 md:py-5 flex items-center justify-between gap-4 cursor-pointer hover:bg-[#f8fbfc] transition-colors">
-                <span>9. ¿Puedo contratar servicios de CCTV, redes o cableado por separado?</span>
+                <span>9. ¿Puedo contratar proyectos de redes, servidores o desarrollo web por separado?</span>
                 <span class="faq-icon w-7 h-7 rounded-lg bg-[#f0f6f8] border border-[#dce8ed] text-samand-teal-text grid place-items-center shrink-0 text-sm font-bold transition-transform duration-200" aria-hidden="true">+</span>
               </button>
             </h3>
             <div id="faq-panel-9" role="region" aria-labelledby="faq-btn-9" hidden class="faq-panel px-5 pb-5 md:px-6 md:pb-5 text-[13.5px] text-[#465a65] leading-[1.75] border-t border-[#eef4f6]">
               <p class="m-0 pt-3.5">
-                Sí. La instalación y configuración de CCTV, control de acceso biométrico, cableado estructurado y despliegue de redes pueden contratarse de forma independiente bajo nuestra modalidad de proyectos puntuales, previa inspección y cotización.
+                Sí. El cableado estructurado, despliegue de redes, proyectos de servidores y el desarrollo de páginas web o aplicativos web a la medida se atienden bajo nuestra modalidad de proyectos puntuales, previa evaluación de alcance y cotización.
               </p>
             </div>
           </div>
@@ -1296,8 +1284,8 @@
                     <option value="Proyecto: Servidores y almacenamiento">Proyecto: Servidores y almacenamiento</option>
                     <option value="Proyecto: Actualización de infraestructura">Proyecto: Implementación / actualización de infraestructura</option>
                     <option value="Proyecto: Instalación de equipos">Proyecto: Instalación y configuración de equipos</option>
-                    <option value="Proyecto: Instalación de CCTV">Proyecto: Instalación y configuración de CCTV</option>
-                    <option value="Proyecto: Asesoría y diagnóstico">Proyecto: Asesoría y diagnóstico de infraestructura</option>
+                    <option value="Proyecto: Página web o aplicativo web">Proyecto: Página web o aplicativo web</option>
+                    <option value="Proyecto: Asesoría y diagnóstico">Proyecto: Asesoría/Consultaría y diagnóstico de infraestructura</option>
                   </optgroup>
                   <optgroup label="Servicios Especializados">
                     <option value="Soporte técnico y mantenimiento">Soporte técnico y mantenimiento</option>
