@@ -370,3 +370,48 @@ if (toggleComparisonBtn && extraComparisonRows.length) {
     iconEl?.classList.toggle('rotate-180', nextState);
   });
 }
+
+/* =========================================
+   8. ENVÍO DE FORMULARIO DE CONTACTO (WEB3FORMS)
+   ========================================= */
+const contactForm = document.querySelector('#contact-form');
+const submitBtn = document.querySelector('#contact-submit-btn');
+const formStatus = document.querySelector('#form-status');
+
+if (contactForm && submitBtn && formStatus) {
+  const submitLabel = submitBtn.querySelector('[data-submit-label]');
+
+  contactForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+
+    submitBtn.disabled = true;
+    if (submitLabel) submitLabel.textContent = 'Enviando solicitud...';
+    formStatus.hidden = true;
+
+    const formData = new FormData(contactForm);
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData
+      });
+      const result = await response.json();
+
+      if (result.success) {
+        formStatus.className = 'm-0 px-3.5 py-2.5 rounded-lg text-[12.5px] font-medium leading-snug bg-[#eaf6f5] border border-[#bfe2df] text-samand-teal-text';
+        formStatus.textContent = '¡Solicitud enviada con éxito! Nuestro equipo te contactará pronto.';
+        contactForm.reset();
+      } else {
+        formStatus.className = 'm-0 px-3.5 py-2.5 rounded-lg text-[12.5px] font-medium leading-snug bg-[#fdf2f2] border border-[#f5c2c7] text-[#842029]';
+        formStatus.textContent = 'No se pudo enviar la solicitud. Intenta de nuevo o escríbenos a contacto@samandtech.net.';
+      }
+    } catch {
+      formStatus.className = 'm-0 px-3.5 py-2.5 rounded-lg text-[12.5px] font-medium leading-snug bg-[#fdf2f2] border border-[#f5c2c7] text-[#842029]';
+      formStatus.textContent = 'Error de conexión. Intenta nuevamente o escríbenos a contacto@samandtech.net.';
+    } finally {
+      formStatus.hidden = false;
+      submitBtn.disabled = false;
+      if (submitLabel) submitLabel.textContent = 'Solicitar diagnóstico';
+    }
+  });
+}
