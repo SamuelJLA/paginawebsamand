@@ -384,6 +384,14 @@ if (contactForm && submitBtn && formStatus) {
   contactForm.addEventListener('submit', async (event) => {
     event.preventDefault();
 
+    const turnstileResponse = contactForm.querySelector('[name="cf-turnstile-response"]')?.value;
+    if (!turnstileResponse) {
+      formStatus.className = 'm-0 px-3.5 py-2.5 rounded-lg text-[12.5px] font-medium leading-snug bg-[#fdf2f2] border border-[#f5c2c7] text-[#842029]';
+      formStatus.textContent = 'Por favor, completa la verificación de seguridad antes de enviar.';
+      formStatus.hidden = false;
+      return;
+    }
+
     submitBtn.disabled = true;
     if (submitLabel) submitLabel.textContent = 'Enviando solicitud...';
     formStatus.hidden = true;
@@ -398,6 +406,7 @@ if (contactForm && submitBtn && formStatus) {
       const result = await response.json();
 
       if (result.success) {
+        if (window.turnstile) turnstile.reset();
         formStatus.className = 'm-0 px-3.5 py-2.5 rounded-lg text-[12.5px] font-medium leading-snug bg-[#eaf6f5] border border-[#bfe2df] text-samand-teal-text';
         formStatus.textContent = '¡Solicitud enviada con éxito! Nuestro equipo te contactará pronto.';
         contactForm.reset();

@@ -83,6 +83,10 @@
   }
   </script>
 
+    <!-- Cloudflare Turnstile -->
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+
 </head>
 <body class="m-0 font-light text-samand-navy bg-[#f8fafb] antialiased">
   <!-- Skip Link accesible -->
@@ -1299,7 +1303,10 @@
               <textarea id="lead-notes" name="notes" rows="3" placeholder="Describe brevemente tu requerimiento, horarios preferidos o situación actual..." class="w-full bg-[#f8fafb] border border-[#cfdbe1] hover:border-[#9cb2bd] focus:bg-white focus:border-samand-teal focus:ring-3 focus:ring-samand-teal/15 rounded-lg px-3 py-2.5 text-base sm:text-[13.5px] font-normal text-samand-navy placeholder:text-[#7a8895] outline-none transition-all resize-y min-h-[76px]"></textarea>
             </div>
 
-            <div class="grid gap-3 mt-1">
+                        <div class="grid gap-3 mt-1">
+              <!-- Widget de Cloudflare Turnstile -->
+              <div class="cf-turnstile" data-sitekey="0x4AAAAAAHC0LpyDMa0Wj_ph" data-theme="light"></div>
+
               <button type="submit" id="contact-submit-btn" class="w-full inline-flex items-center justify-center gap-3 bg-gradient-to-br from-samand-cyan to-[#0bb3d4] hover:from-[#3bd3f0] hover:to-samand-cyan text-samand-navy font-bold text-sm py-3.5 px-5 rounded-md cursor-pointer transition-all hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed">
                 <span data-submit-label>Solicitar diagnóstico</span>
                 <span aria-hidden="true">→</span>
@@ -1307,6 +1314,7 @@
 
               <p id="form-status" role="status" aria-live="polite" hidden class="m-0 px-3.5 py-2.5 rounded-lg text-[12.5px] font-medium leading-snug"></p>
             </div>
+
           </form>
         </div>
       </div>
